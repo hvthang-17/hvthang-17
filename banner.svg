@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 244" width="1000" height="244" role="img" aria-labelledby="title">
+  <title id="title">Hoàng Văn Thắng · Lập trình web · @hvthang-17</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".35">
+      <stop stop-color="#09182e"/><stop offset=".63" stop-color="#102849"/><stop offset="1" stop-color="#133d50"/>
+    </linearGradient>
+    <linearGradient id="face" x2=".95" y2=".7">
+      <stop stop-color="#52edcf"/><stop offset="1" stop-color="#36b6f3"/>
+    </linearGradient>
+    <linearGradient id="rim">
+      <stop stop-color="#0e7695"/><stop offset=".5" stop-color="#268ab3"/><stop offset=".51" stop-color="#225c94"/><stop offset="1" stop-color="#064464"/>
+    </linearGradient>
+    <pattern id="grid" width="76" height="38" patternUnits="userSpaceOnUse">
+      <path d="M0 0 76 38M0 38 76 0" fill="none" stroke="#74dce0" stroke-opacity=".15"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+    <mask id="right"><rect x="435" width="580" height="244" fill="url(#fade)"/></mask>
+    <clipPath id="edge"><rect width="1000" height="244" rx="22"/></clipPath>
+    <g id="chip" stroke="#69e1ee" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M-115 0v9q0 5 8 9l95 47q12 6 24 0l95-47q8-4 8-9V0" fill="url(#rim)"/>
+      <path d="M-107-8-12-55q12-6 24 0L107-8q16 8 0 16L12 55q-12 6-24 0L-107 8q-16-8 0-16Z" fill="currentColor"/>
+    </g>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1000" height="244" fill="url(#sky)"/>
+    <rect width="1000" height="244" fill="url(#grid)" mask="url(#right)"/>
+    <g fill="none" stroke="#52e6cc" stroke-width="2" opacity=".65">
+      <path d="m581 34 84 42 60-30m-167 99 56-28 103 51m-151 85 119-60 77 38M854 77l106-53M872 105l96-48 52 26M839 153l113 56 72-36"/>
+      <path d="m612 76 73 36M759 36l56-28m39 108 75 38 78-39" stroke="#6ba7ff"/>
+    </g>
+    <g fill="#74ffe0">
+      <circle cx="581" cy="34" r="4"/><circle cx="558" cy="145" r="4"/><circle cx="685" cy="193" r="4"/>
+      <circle cx="960" cy="24" r="4"/><circle cx="952" cy="209" r="4"/><circle cx="929" cy="154" r="4"/>
+    </g>
+    <use href="#chip" x="792" y="157" color="#1c4469"/>
+    <use href="#chip" x="792" y="117" color="#166585"/>
+    <use href="#chip" x="792" y="77" color="#32d4c6"/>
+    <path d="M685 69 780 22q12-6 24 0l95 47q16 8 0 16l-95 47q-12 6-24 0l-95-47q-16-8 0-16" fill="url(#face)"/>
+    <path d="m759 65-25 12 25 12m66-24 25 12-25 12m-18-34-30 44" fill="none" stroke="#092947" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+    <g font-family="Consolas, monospace" font-size="19">
+      <text x="52" y="62" fill="#5de9d1" font-weight="bold">&gt;_ <tspan fill="#c5ddec" font-weight="normal">@hvthang-17</tspan></text>
+      <text x="50" y="135" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="55" letter-spacing="-1.5" fill="#f5fbff">Hoàng Văn Thắng</text>
+      <text x="52" y="189" fill="#60e5cb" font-size="22" font-weight="bold">// <tspan fill="#d1e6ff" font-weight="normal">Lập trình web</tspan></text>
+    </g>
+  </g>
+</svg>

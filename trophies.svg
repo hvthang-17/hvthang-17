@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="192" viewBox="0 0 970 192" font-family="Segoe UI,Arial,sans-serif" role="img">
+<title>Thành tích năm qua · 372 đóng góp · 73 ngày · Chuỗi 10 ngày · Tối đa 20 đóng góp mỗi ngày</title>
+<rect x="1" y="1" width="968" height="190" rx="18" fill="#f7fafe" stroke="#d5e2ef"/>
+<g transform="translate(122 61)" stroke="#a46000" stroke-width="4" stroke-linejoin="round">
+<circle r="42" fill="#a46000" fill-opacity=".09" stroke="none"/>
+<path d="M-17-18H-29Q-29 3-14 3M17-18H29Q29 3 14 3M0 12V25M-14 26H14" fill="none"/>
+<path d="M-18-24H18Q18 13 0 13Q-18 13-18-24Z" fill="#a46000"/>
+<path d="M0-19 3-12 10-12 5-7 6 0 0-4-6 0-5-7-10-12-3-12Z" fill="#f7fafe" stroke="none"/></g>
+<text x="122" y="140" font-size="30" fill="#142b49" font-weight="700" text-anchor="middle">372</text>
+<text x="122" y="169" font-size="19" fill="#48617c" font-weight="500" text-anchor="middle">Đóng góp</text>
+<path d="M243 32v135" stroke="#d5e2ef"/>
+<g transform="translate(364 61)" stroke="#1764bc" stroke-width="4" stroke-linejoin="round">
+<circle r="42" fill="#1764bc" fill-opacity=".09" stroke="none"/>
+<path d="M-17-18H-29Q-29 3-14 3M17-18H29Q29 3 14 3M0 12V25M-14 26H14" fill="none"/>
+<path d="M-18-24H18Q18 13 0 13Q-18 13-18-24Z" fill="#1764bc"/>
+<path d="M0-19 3-12 10-12 5-7 6 0 0-4-6 0-5-7-10-12-3-12Z" fill="#f7fafe" stroke="none"/></g>
+<text x="364" y="140" font-size="30" fill="#142b49" font-weight="700" text-anchor="middle">73</text>
+<text x="364" y="169" font-size="19" fill="#48617c" font-weight="500" text-anchor="middle">Ngày hoạt động</text>
+<path d="M485 32v135" stroke="#d5e2ef"/>
+<g transform="translate(606 61)" stroke="#057769" stroke-width="4" stroke-linejoin="round">
+<circle r="42" fill="#057769" fill-opacity=".09" stroke="none"/>
+<path d="M-17-18H-29Q-29 3-14 3M17-18H29Q29 3 14 3M0 12V25M-14 26H14" fill="none"/>
+<path d="M-18-24H18Q18 13 0 13Q-18 13-18-24Z" fill="#057769"/>
+<path d="M0-19 3-12 10-12 5-7 6 0 0-4-6 0-5-7-10-12-3-12Z" fill="#f7fafe" stroke="none"/></g>
+<text x="606" y="140" font-size="30" fill="#142b49" font-weight="700" text-anchor="middle">10</text>
+<text x="606" y="169" font-size="19" fill="#48617c" font-weight="500" text-anchor="middle">Ngày liên tiếp</text>
+<path d="M727 32v135" stroke="#d5e2ef"/>
+<g transform="translate(848 61)" stroke="#a46000" stroke-width="4" stroke-linejoin="round">
+<circle r="42" fill="#a46000" fill-opacity=".09" stroke="none"/>
+<path d="M-17-18H-29Q-29 3-14 3M17-18H29Q29 3 14 3M0 12V25M-14 26H14" fill="none"/>
+<path d="M-18-24H18Q18 13 0 13Q-18 13-18-24Z" fill="#a46000"/>
+<path d="M0-19 3-12 10-12 5-7 6 0 0-4-6 0-5-7-10-12-3-12Z" fill="#f7fafe" stroke="none"/></g>
+<text x="848" y="140" font-size="30" fill="#142b49" font-weight="700" text-anchor="middle">20</text>
+<text x="848" y="169" font-size="19" fill="#48617c" font-weight="500" text-anchor="middle">Kỷ lục một ngày</text>
+</svg>

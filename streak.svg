@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="478" height="184" viewBox="0 0 478 184" font-family="Segoe UI,Arial,sans-serif" role="img">
+<title>Chuỗi đóng góp · Hiện tại 1 · Dài nhất 10 · Trong 30 ngày 20</title>
+<rect x="1" y="1" width="476" height="182" rx="18" fill="#f7fafe" stroke="#d5e2ef"/>
+<text x="24" y="37" font-size="22" fill="#142b49" font-weight="700" text-anchor="start">Chuỗi đóng góp</text>
+<text x="454" y="36" font-size="15" fill="#48617c" font-weight="500" text-anchor="end">16/12/2026</text>
+<text x="82" y="95" font-size="36" fill="#057769" font-weight="700" text-anchor="middle">1</text>
+<text x="82" y="124" font-size="16" fill="#142b49" font-weight="500" text-anchor="middle">Hiện tại</text>
+<path d="M160 65v59" stroke="#d5e2ef"/>
+<text x="239" y="95" font-size="36" fill="#057769" font-weight="700" text-anchor="middle">10</text>
+<text x="239" y="124" font-size="16" fill="#142b49" font-weight="500" text-anchor="middle">Dài nhất</text>
+<path d="M317 65v59" stroke="#d5e2ef"/>
+<text x="396" y="95" font-size="36" fill="#057769" font-weight="700" text-anchor="middle">20</text>
+<text x="396" y="124" font-size="16" fill="#142b49" font-weight="500" text-anchor="middle">Trong 30 ngày</text>
+<text x="239" y="162" font-size="15" fill="#48617c" font-weight="500" text-anchor="middle">Số ngày · Theo lịch GitHub năm qua</text>
+</svg>
