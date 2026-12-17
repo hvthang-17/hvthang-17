@@ -3,11 +3,6 @@
   <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="32" align="center" alt="Xin chào" />
 </h1>
 
-<p align="center">
-  <strong>Lập trình web full-stack</strong><br />
-  Sinh viên năm tư ngành Kỹ thuật phần mềm tại VKU, Đà Nẵng
-</p>
-
 <table align="center">
   <tr>
     <th align="left" width="112">Frontend</th>
