@@ -131,67 +131,6 @@ def render(days, repos, dark):
               text(x, 140, n, 30, ink, 700), text(x, 169, label, 19, sub)]
     save("trophies", f"Thành tích năm qua · {sum(counts)} đóng góp · {active} ngày · "
          f"Chuỗi {best} ngày · Tối đa {max(counts)} đóng góp mỗi ngày", 970, 192, p)
-    save("snake", "Rắn ăn các ô trên lịch đóng góp GitHub", 970, 178,
-         snake(days, dark, edge))
-
-
-def snake(days, dark, edge):
-    # Each occupied column is traversed once, from the nearest end.
-    start = min(days) - timedelta(days=(min(days).weekday()+1) % 7)
-    cells = {divmod((d-start).days, 7): n for d, n in days.items()}
-    width = max(x for x, _ in cells) + 1
-    route = [(-1, 3)]
-    for x in range(width):
-        y = route[-1][1]
-        route.append((x, y))
-        rows = [j for j in range(7) if cells.get((x, j))]
-        if rows:
-            low, high = min(rows), max(rows)
-            # Avoid doubling back: turn in the gap between columns instead.
-            if low < y < high:
-                route.pop()
-                route.append((x-.5, y))
-                target = min((low, high), key=lambda k: abs(k-y))
-                while y != target:
-                    y += 1 if y < target else -1
-                    route.append((x-.5, y))
-                route.append((x, y))
-            target = high if y <= low else low
-            while y != target:
-                y += 1 if y < target else -1
-                route.append((x, y))
-    route.append((width, route[-1][1]))
-    route = [(-1, 3)] * 6 + route + [route[-1]] * 12
-    length = len(route)-1
-    duration = round(length * .108, 2)
-    pad = (970 - width*17) / 2
-    def pos(x, y):
-        return pad + x*17, 29.5 + y*17
-    colors = ([edge, "#136459", "#159579", "#29c596", "#76f5ca"] if dark else
-              ["#dfebf2", "#aceadd", "#50cbb0", "#0f9b87", "#036655"])
-    head = "#ffbf5b" if dark else "#ed8219"
-    p = [f'<defs><clipPath id="board"><rect x="{pad-1}" y="23" width="{width*17-1}" height="132"/></clipPath></defs>',
-         '<g clip-path="url(#board)">']
-    for (x, y), n in sorted(cells.items()):
-        a, b = pos(x, y)
-        color = colors[sum(n >= t for t in (1, 3, 6, 10))]
-        p.append(f'<rect x="{a}" y="{b}" width="14" height="14" rx="3.5" fill="{color}">')
-        if n:
-            t = route.index((x, y)) / length
-            p.append(f'<animate attributeName="fill" values="{color};{edge};{color}" '
-                     f'keyTimes="0;{t:.6f};1" calcMode="discrete" dur="{duration}s" repeatCount="indefinite"/>')
-        p.append('</rect>')
-    coords = [f'{a:g} {b:g}' for a, b in (pos(*pt) for pt in route)]
-    for j in range(5, -1, -1):
-        values = ';'.join([coords[0]] * j + coords[:len(coords)-j])
-        p += [f'<g transform="translate(-40 0)"><animateTransform attributeName="transform" type="translate" '
-              f'values="{values}" dur="{duration}s" repeatCount="indefinite"/>',
-              f'<rect x="{j*.55:g}" y="{j*.55:g}" width="{15-j*1.1:g}" height="{15-j*1.1:g}" '
-              f'rx="4" fill="{head}" opacity="{1-j*.1:.1f}"/>']
-        if not j:
-            p.append('<path d="M9.5 4h2.5v2.5H9.5zm0 5h2.5v2.5H9.5z" fill="#12233a"/>')
-        p.append('</g>')
-    return p + ['</g>']
 
 
 if __name__ == "__main__":

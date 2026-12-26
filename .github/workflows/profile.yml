@@ -1,0 +1,38 @@
+name: Update GitHub profile
+
+on:
+  schedule:
+    - cron: '27 17 * * *' # 00:27 in Vietnam
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile.yml'
+      - 'assets/stats.py'
+      - 'assets/streak_card.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-images
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.repository == 'hvthang-17/hvthang-17' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Generate the GitHub activity card
+        run: python3 assets/stats.py
+      - name: Save the updated activity card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets/streak.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh GitHub activity card"
+            git push origin HEAD:main
+          fi

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title description" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+<title id="title">GitHub contribution streaks</title>
+<desc id="description">429 contributions since Jan 1, 2025. Current streak in days: 1. Longest streak in days: 10.</desc>
+<rect x=".5" y=".5" width="494" height="194" rx="4" fill="#141321" stroke="#e4e2e2"/>
+<path d="M165 27v144 M330 27v144" stroke="#e4e2e2" stroke-opacity=".85"/>
+<text x="82.5" y="80.5" font-size="27" fill="#fe428e" font-weight="700">429</text>
+<text x="82.5" y="116" font-size="14" fill="#fe428e" font-weight="400">Total Contributions</text>
+<text x="82.5" y="146" font-size="12" fill="#a9fef7" font-weight="400">Jan 1, 2025 - Present</text>
+<path d="M234.5 33a40 40 0 1 0 26 0" fill="none" stroke="#fe428e" stroke-width="5"/>
+<path fill="#fe428e" fill-rule="evenodd" d="M248 20C250 26 249 28 245 29Q243 29 243 25C240 28 239 32 240 36C242 44 254 43 255 35Q256 28 248 20ZM251 28C251 32 246 32 244 33C242 36 246 39 249 38C253 37 254 32 251 28Z"/>
+<text x="247.5" y="80.5" font-size="27" fill="#f8d847" font-weight="700">1</text>
+<text x="247.5" y="139" font-size="14" fill="#f8d847" font-weight="700">Current Streak</text>
+<text x="247.5" y="166" font-size="12" fill="#a9fef7" font-weight="400">Dec 25</text>
+<text x="412.5" y="80.5" font-size="27" fill="#fe428e" font-weight="700">10</text>
+<text x="412.5" y="116" font-size="14" fill="#fe428e" font-weight="400">Longest Streak</text>
+<text x="412.5" y="146" font-size="12" fill="#a9fef7" font-weight="400">Nov 25 - Dec 4</text>
+</svg>
